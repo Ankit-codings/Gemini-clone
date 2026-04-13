@@ -1,2 +1,8 @@
-# Gemini-clone
-This is absolutely self made first website after learning web development without watching any tutorial for improvment of my Frontend Web Development skills. Here, you can see i used Bootstrap which is a Framework to bulid website
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
